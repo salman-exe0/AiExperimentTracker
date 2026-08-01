@@ -1,0 +1,13 @@
+[
+    {
+        "id": 1,
+        "model": "Random Forest",
+        "dataset": "iris.csv",
+        "accuracy": 96.8,
+        "loss": 0.08,
+        "learning_rate": 0.01,
+        "epochs": 50,
+        "optimizer": "50",
+        "date_created": "2026-08-01"
+    }
+]
