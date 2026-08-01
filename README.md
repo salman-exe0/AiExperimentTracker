@@ -78,7 +78,7 @@ AI_Experiment_Tracker/
 ## ▶️ How to Run
 
 ``` bash
-git clone https://github.com/your-username/AI-Experiment-Tracker.git
+git clone https://github.com/salman-exe0/AI-Experiment-Tracker.git
 cd AI_Experiment_Tracker
 python Main.py
 ```
